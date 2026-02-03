@@ -159,3 +159,9 @@ This screen manages the tab navigation logic and screen transitions.
    ```
 
 ### Images of the outcome 
+<img width="1206" height="2622" alt="Simulator Screenshot - fultter project 1 - 2026-02-03 at 11 49 55" src="https://github.com/user-attachments/assets/f37c62ae-7383-4c01-80bf-91948afd53c1" />
+<img width="1206" height="2622" alt="Simulator Screenshot - fultter project 1 - 2026-02-03 at 11 50 01" src="https://github.com/user-attachments/assets/4bf84fc0-fe5f-40ee-b315-1e1c41996733" />
+<img width="1206" height="2622" alt="Simulator Screenshot - fultter project 1 - 2026-02-03 at 11 50 06" src="https://github.com/user-attachments/assets/ca778901-0a83-4753-a24f-b3c96b76c00a" />
+
+
+
